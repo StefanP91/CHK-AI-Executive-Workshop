@@ -1,0 +1,225 @@
+
+
+@media (max-width: 435px) {
+    html, body {
+        overflow-x: hidden !important;
+    }
+
+    .spots {
+        display: none !important;
+    }
+
+    & .nav {
+        padding: 0 !important;
+        margin-top: 0 !important;
+        background-color: white !important;
+    }
+
+    & .nav-item{
+        text-align: center !important;
+    }
+
+    #hero{
+        padding: 25% 5% 5% 5%;
+        
+        & .hero-inner{
+
+            & span{
+                padding: 1% 2%;
+            }
+
+            & h1{
+                font-size: 32px;
+            }
+
+            & p{
+                font-size: 18px;         
+            }
+
+            & .reserve-btn{
+                padding: 3%;
+                text-align: center;
+            }
+
+            & .agenda-btn{
+                padding: 3%;
+                text-align: center;
+            }
+
+            & .persons-text{
+                text-wrap: wrap;
+            }
+        }
+    }
+
+    #workshopDetails{
+        padding: 3% 0;
+    }
+
+    #whyThisWorkshop{
+        background-color: #F9FAFB;
+        padding: 5% 0;
+
+        & .intro{
+            width: 100%;
+
+            & h1{
+                font-size: 28px;
+            }
+
+            & p{
+                font-size: 18px;
+            }
+        }
+    }
+
+    #investment{
+        padding: 5% 0;
+
+        & .investment-inner{
+
+            & .intro{
+                & h1{
+                    font-size: 28px;
+                    text-align: center;
+                }
+
+                & p{
+                    font-size: 18px;
+                    text-align: center;
+                }
+
+            }
+        }
+    }
+
+    #meetYourMentor{
+
+        & h1{
+            font-size: 28px;
+            margin-bottom: 5%;
+        }
+    }
+
+    #whatYouGain{
+        & .intro{
+            & h1{
+                font-size: 28px;
+            }
+
+            & p{
+                font-size: 18px;
+                text-align: center;
+            }
+        }
+    }
+
+    #agenda{
+        padding: 5% 0;
+
+        & .intro{
+
+            & h1{
+                font-size: 28px;
+            }
+
+            & p{
+                font-size: 18px;
+                text-align: center;
+            }
+        }
+
+        & .agenda-container{
+            
+            & .agenda-item{
+                display: flex;
+                width: 100%;
+
+                & .time{
+                    font-size: 14px;
+                    text-align: center;
+                }
+
+                & .description{
+                    padding: 2%;
+
+                    & h6{
+                        font-size: 18px;
+                    }
+                }
+            }
+        }
+
+    }
+
+    #whoShouldJoin{
+        & .intro{
+            & h1{
+                font-size: 28px;
+            }
+
+            & p{
+                font-size: 18px;
+                text-align: center;
+            }
+        }
+
+        & .card{
+            & h6{
+                font-size: 18px;
+            }
+
+            & .ch-logo{
+                width: 80px;
+            }
+        }
+    }
+
+    #leadWithAI{
+        & .lead-with-ai-inner{
+            & .intro{
+                & h1{
+                    font-size: 28px;
+                }
+
+                & p{
+                    font-size: 18px;
+                    text-align: center;
+                }
+            }
+
+            & .card{
+                & a{
+                    padding: 3%;
+                }
+            }
+
+            & .best-value{
+                position: absolute;
+                top: 10px;
+                right: 10px;
+                left: auto;
+                transform: translate(0);
+                width: fit-content;
+            }
+
+            & .outro{
+                gap: 5px;
+
+                & p{
+                    font-size: 18px;
+                }
+
+                & .contact-btn{
+                    padding: 3%;
+                    text-align: center;                    
+                }
+
+                & .schedule-call-btn{
+                    padding: 3%;
+                }  
+            }
+        }
+    }
+
+}
